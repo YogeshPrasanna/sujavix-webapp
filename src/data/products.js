@@ -35,7 +35,7 @@ export const stoneMessage = ({ name, category }) =>
   `Hello Sujavix Global, I am interested in ${name} (${category}). Please share pricing, slab photos, and availability.`
 
 // TODO: Replace with client detail - all sample images must be cleared or replaced before publishing.
-// Temporary web references from https://www.lakiven.com/products.html and six concept swatches.
+// Temporary third-party photographs and six concept swatches.
 const shades = [
   ['granite-sira-grey', 'Sira Grey', 'Grey'],
   ['granite-black-galaxy', 'Black Galaxy', 'Black'],
@@ -171,7 +171,7 @@ export const products = shades.map(([slug, name, colorFamily, illustration]) => 
     finishes,
     applications,
     summary: `${name} ${category.toLowerCase()} for ${applications.join(', ').toLowerCase()}. Request current bundle photos to check colour and movement.`,
-    image: illustration ? null : `/temp-lakiven/${slug}.jpg`,
+    image: illustration ? null : `/stones/${slug}.jpg`,
     isTempPlaceholder: true,
     featured: slug === preview,
   }

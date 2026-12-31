@@ -49,9 +49,9 @@ All seven records in `src/data/certifications.js` are samples pending upload. Th
 
 ## Temporary catalog
 
-The [Lakiven catalog](https://www.lakiven.com/products.html) and [homepage](https://www.lakiven.com/) were checked for references. The 113 JPEGs below are temporary third-party images, some at very low resolution. No publication licence is assumed. Replace them with approved full-slab images, or secure permission before any public use. Remove unused temporary files from public before deployment. The site makes no runtime requests to Lakiven.
+The 113 JPEGs below are temporary third-party images, some at very low resolution. No publication licence is assumed. Replace them with approved full-slab images, or secure permission before any public use. Remove unused temporary files from public before deployment.
 
-The following filenames are relative to `public/temp-lakiven/`. Each source URL uses `https://www.lakiven.com/assets/img/stones/` followed by that filename. Review all names, colour families, origins, forms, finishes, summaries, applications and actual availability in `src/data/products.js`. Change the image path if relocating files, remove the illustration flag where applicable, and clear `isTempPlaceholder` for approved entries. Blue Dunes and Black Forest are also used in the mosaic or quote band.
+The following filenames are relative to `public/stones/`. Review all names, colour families, origins, forms, finishes, summaries, applications and actual availability in `src/data/products.js`. Change the image path if relocating files, remove the illustration flag where applicable, and clear `isTempPlaceholder` for approved entries. Blue Dunes and Black Forest are also used in the mosaic or quote band.
 
 ### Granite
 
