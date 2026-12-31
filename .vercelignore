@@ -1,0 +1,6 @@
+/docs/
+/.qa/
+/.vscode/
+/tests/
+*.mov
+raw_video.mp4

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+[Dd]ocs/raw*
+*.mov
+raw_video.mp4
+[Dd]ocs/sujavix.mp4
+.vercel/
+.qa/
+docs
